@@ -284,9 +284,8 @@ async function renderHeader(config, mode, faceGrid) {
       95%, 100% { fill: var(--base); opacity: 0.7; }
     }
     @keyframes fadeTxt {
-      0%, 10% { opacity: 0; }
-      22%, 85% { opacity: 1; }
-      95%, 100% { opacity: 0; }
+      0%, 100% { opacity: 0.92; }
+      20%, 85% { opacity: 1; }
     }
     .sq { transform-box: fill-box; transform-origin: center; animation: popSq 12s ease-in-out infinite; }
     .name-lit { animation: nameLit 12s ease-in-out infinite; }
@@ -342,9 +341,8 @@ async function renderAbout(config, mode) {
       95%, 100% { stroke-dashoffset: 260; }
     }
     @keyframes popRow {
-      0%, 4% { opacity: 0; transform: translateX(-8px); }
+      0%, 100% { opacity: 0.85; transform: translateX(0); }
       15%, 85% { opacity: 1; transform: translateX(0); }
-      95%, 100% { opacity: 0; transform: translateX(-8px); }
     }
     .branch-line { animation: drawLine 12s ease-in-out infinite; }
     .commit-row { animation: popRow 12s ease-in-out infinite; }
@@ -467,9 +465,8 @@ async function renderStats(data, isSample, mode) {
       95%, 100% { opacity: 0; transform: translateY(-10px); }
     }
     @keyframes fadeVal {
-      0%, 6% { opacity: 0; }
+      0%, 100% { opacity: 0.85; }
       18%, 85% { opacity: 1; }
-      95%, 100% { opacity: 0; }
     }
     .drop-block { animation: dropBlock 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
     .fade-val { animation: fadeVal 12s ease-in-out infinite; }
@@ -724,7 +721,7 @@ async function renderLinkCard(link, idx, mode) {
   `;
 
   const extraCss = `
-    @keyframes lPop { 0%, 5% { opacity: 0; transform: translateY(6px); } 18%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(6px); } }
+    @keyframes lPop { 0%, 100% { opacity: 0.9; transform: translateY(0); } 18%, 85% { opacity: 1; transform: translateY(0); } }
     .link-grp { animation: lPop 12s ease-in-out infinite; }
   `;
 

@@ -7,19 +7,19 @@
   "theme": "red",
   "about": [
     {
-      "message": "feat: building scalable web apps & tools",
+      "message": "learn: reverse engineering, modding & game dev",
       "date": "2026-12"
     },
     {
-      "message": "learn: exploring systems & security tooling",
+      "message": "build: apps, web platforms & developer tools",
       "date": "2026-11"
     },
     {
-      "message": "ship: launched tgdriveo, pymob & mystoree",
+      "message": "ship: tgdriveo, pymob, mystoree & aboutmee",
       "date": "2026-10"
     },
     {
-      "message": "init: started coding journey",
+      "message": "init: started coding & building in public",
       "date": "2024-01"
     }
   ],
@@ -32,6 +32,13 @@
     { "name": "Git", "icon": "siGit" }
   ],
   "projects": [
+    {
+      "name": "aboutmee.pages.dev",
+      "url": "https://aboutmee.pages.dev",
+      "description": "Personal portfolio showcasing projects, skills & experiments.",
+      "language": "JavaScript",
+      "tags": ["Portfolio", "Web", "UI"]
+    },
     {
       "name": "tgdriveo.pages.dev",
       "url": "https://tgdriveo.pages.dev",
@@ -52,16 +59,15 @@
       "description": "Modern storefront & digital catalog web application.",
       "language": "JavaScript",
       "tags": ["Store", "Frontend", "UI"]
-    },
-    {
-      "name": "Profile",
-      "url": "https://github.com/v54087912-collab/Profile",
-      "description": "Animated GitHub profile built completely out of contribution squares.",
-      "language": "JavaScript",
-      "tags": ["SVG", "CSS", "Automation"]
     }
   ],
   "links": [
+    {
+      "label": "Portfolio",
+      "value": "aboutmee.pages.dev",
+      "url": "https://aboutmee.pages.dev",
+      "icon": "siCloudflarepages"
+    },
     {
       "label": "GitHub",
       "value": "v54087912-collab",
@@ -69,22 +75,16 @@
       "icon": "siGithub"
     },
     {
-      "label": "Instagram",
-      "value": "Instagram",
-      "url": "https://instagram.com/",
-      "icon": "siInstagram"
+      "label": "tgdriveo",
+      "value": "tgdriveo.pages.dev",
+      "url": "https://tgdriveo.pages.dev",
+      "icon": "siTelegram"
     },
     {
-      "label": "LinkedIn",
-      "value": "LinkedIn",
-      "url": "https://linkedin.com/",
-      "icon": "siLinkedin"
-    },
-    {
-      "label": "Email",
-      "value": "Contact",
-      "url": "mailto:hello@example.com",
-      "icon": "mail"
+      "label": "mystoree",
+      "value": "mystoree.pages.dev",
+      "url": "https://mystoree.pages.dev",
+      "icon": "siVercel"
     }
   ]
 }
