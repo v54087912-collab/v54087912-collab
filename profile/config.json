@@ -1,0 +1,90 @@
+{
+  "username": "v54087912-collab",
+  "name": "Team Exploit",
+  "role": "Full Stack Developer",
+  "location": "India",
+  "photo": "profile/photo.jpg",
+  "theme": "red",
+  "about": [
+    {
+      "message": "feat: building scalable web apps & tools",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn: exploring systems & security tooling",
+      "date": "2026-11"
+    },
+    {
+      "message": "ship: launched tgdriveo, pymob & mystoree",
+      "date": "2026-10"
+    },
+    {
+      "message": "init: started coding journey",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    { "name": "HTML", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss3" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "tgdriveo.pages.dev",
+      "url": "https://tgdriveo.pages.dev",
+      "description": "Cloud storage & file management interface powered by Telegram.",
+      "language": "JavaScript",
+      "tags": ["Cloud", "Web", "Pages"]
+    },
+    {
+      "name": "pymob.pages.dev",
+      "url": "https://pymob.pages.dev",
+      "description": "Python-focused mobile & web utility platform.",
+      "language": "Python",
+      "tags": ["Python", "Tools", "Web"]
+    },
+    {
+      "name": "mystoree.pages.dev",
+      "url": "https://mystoree.pages.dev",
+      "description": "Modern storefront & digital catalog web application.",
+      "language": "JavaScript",
+      "tags": ["Store", "Frontend", "UI"]
+    },
+    {
+      "name": "Profile",
+      "url": "https://github.com/v54087912-collab/Profile",
+      "description": "Animated GitHub profile built completely out of contribution squares.",
+      "language": "JavaScript",
+      "tags": ["SVG", "CSS", "Automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "value": "v54087912-collab",
+      "url": "https://github.com/v54087912-collab",
+      "icon": "siGithub"
+    },
+    {
+      "label": "Instagram",
+      "value": "Instagram",
+      "url": "https://instagram.com/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "LinkedIn",
+      "value": "LinkedIn",
+      "url": "https://linkedin.com/",
+      "icon": "siLinkedin"
+    },
+    {
+      "label": "Email",
+      "value": "Contact",
+      "url": "mailto:hello@example.com",
+      "icon": "mail"
+    }
+  ]
+}

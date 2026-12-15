@@ -1,0 +1,20 @@
+{
+  "name": "profile-readme-squares",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "sharp": "0.33.5",
+    "simple-icons": "13.21.0",
+    "subset-font": "2.4.0"
+  },
+  "optionalDependencies": {
+    "@img/sharp-wasm32": "0.35.6"
+  }
+}
