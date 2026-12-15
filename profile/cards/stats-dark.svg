@@ -45,50 +45,39 @@
   <rect class="card-bg" x="1" y="1" width="628" height="328" rx="14" />
   
     <text class="mono sec" x="32" y="42" font-size="14" font-weight="700">GITHUB STATS</text>
-    <text class="mono sec" x="598" y="42" font-size="12" text-anchor="end">Sample data</text>
+    
     <rect class="drop-block" x="75" y="250" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.00s" />
 <rect class="drop-block" x="75" y="232" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.08s" />
 <rect class="drop-block" x="75" y="214" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.16s" />
 <rect class="drop-block" x="75" y="196" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.24s" />
 <rect class="drop-block" x="75" y="178" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.32s" />
-<rect class="drop-block" x="75" y="160" width="48" height="14" rx="3" fill="#E1141A" style="animation-delay:0.40s" />
-<rect class="drop-block" x="75" y="142" width="48" height="14" rx="3" fill="#E1141A" style="animation-delay:0.48s" />
-<rect class="drop-block" x="75" y="124" width="48" height="14" rx="3" fill="#E1141A" style="animation-delay:0.56s" />
-<rect class="drop-block" x="75" y="106" width="48" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.64s" />
 
-      <text class="mono txt fade-val" x="99" y="96" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.82s">342</text>
+      <text class="mono txt fade-val" x="99" y="168" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.50s">31</text>
       <text class="mono sec" x="99" y="294" font-size="13" text-anchor="middle">Commits</text>
     <rect class="drop-block" x="183" y="250" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.18s" />
 <rect class="drop-block" x="183" y="232" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.26s" />
 <rect class="drop-block" x="183" y="214" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.34s" />
 <rect class="drop-block" x="183" y="196" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.42s" />
-<rect class="drop-block" x="183" y="178" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.50s" />
 
-      <text class="mono txt fade-val" x="207" y="168" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.68s">28</text>
+      <text class="mono txt fade-val" x="207" y="186" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.60s">9</text>
       <text class="mono sec" x="207" y="294" font-size="13" text-anchor="middle">PRs</text>
     <rect class="drop-block" x="291" y="250" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.36s" />
-<rect class="drop-block" x="291" y="232" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.44s" />
-<rect class="drop-block" x="291" y="214" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.52s" />
-<rect class="drop-block" x="291" y="196" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.60s" />
-<rect class="drop-block" x="291" y="178" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.68s" />
 
-      <text class="mono txt fade-val" x="315" y="168" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.86s">19</text>
+      <text class="mono txt fade-val" x="315" y="240" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.54s">0</text>
       <text class="mono sec" x="315" y="294" font-size="13" text-anchor="middle">Issues</text>
     <rect class="drop-block" x="399" y="250" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.54s" />
 <rect class="drop-block" x="399" y="232" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.62s" />
 <rect class="drop-block" x="399" y="214" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.70s" />
 <rect class="drop-block" x="399" y="196" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.78s" />
-<rect class="drop-block" x="399" y="178" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.86s" />
-<rect class="drop-block" x="399" y="160" width="48" height="14" rx="3" fill="#E1141A" style="animation-delay:0.94s" />
 
-      <text class="mono txt fade-val" x="423" y="150" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:1.12s">47</text>
+      <text class="mono txt fade-val" x="423" y="186" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:0.96s">13</text>
       <text class="mono sec" x="423" y="294" font-size="13" text-anchor="middle">Stars</text>
     <rect class="drop-block" x="507" y="250" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.72s" />
 <rect class="drop-block" x="507" y="232" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.80s" />
 <rect class="drop-block" x="507" y="214" width="48" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.88s" />
 <rect class="drop-block" x="507" y="196" width="48" height="14" rx="3" fill="#9A1218" style="animation-delay:0.96s" />
 
-      <text class="mono txt fade-val" x="531" y="186" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:1.14s">16</text>
+      <text class="mono txt fade-val" x="531" y="186" font-size="16" font-weight="700" text-anchor="middle" style="animation-delay:1.14s">10</text>
       <text class="mono sec" x="531" y="294" font-size="13" text-anchor="middle">Repos</text>
     
   
