@@ -416,6 +416,7 @@
 <rect class="cal-sq" x="872" y="132" width="13" height="13" rx="2.5" fill="#24100F" style="animation-delay:0.78s" />
 <rect class="cal-sq" x="872" y="148" width="13" height="13" rx="2.5" fill="#24100F" style="animation-delay:0.78s" />
 <rect class="cal-sq" x="872" y="164" width="13" height="13" rx="2.5" fill="#24100F" style="animation-delay:0.78s" />
+<rect class="cal-sq" x="872" y="180" width="13" height="13" rx="2.5" fill="#24100F" style="animation-delay:0.78s" />
 </g>
     <line x1="904" y1="68" x2="904" y2="250" stroke="#2E1A1C" stroke-width="1.5" />
     <text class="mono sec" x="928" y="94" font-size="13">TOTAL CONTRIBUTIONS</text>
