@@ -108,7 +108,7 @@
 <rect class="lang-sq" x="150" y="208" width="18" height="18" rx="3.5" fill="#E1141A" style="animation-delay:1.17s" />
 <rect class="lang-sq" x="172" y="208" width="18" height="18" rx="3.5" fill="#E1141A" style="animation-delay:1.19s" />
 <rect class="lang-sq" x="194" y="208" width="18" height="18" rx="3.5" fill="#E1141A" style="animation-delay:1.21s" />
-<rect class="lang-sq" x="216" y="208" width="18" height="18" rx="3.5" fill="#E1141A" style="animation-delay:1.22s" />
+<rect class="lang-sq" x="216" y="208" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.22s" />
 <rect class="lang-sq" x="238" y="208" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.24s" />
 <rect class="lang-sq" x="40" y="230" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.26s" />
 <rect class="lang-sq" x="62" y="230" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.28s" />
@@ -123,7 +123,7 @@
 <rect class="lang-sq" x="40" y="252" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.44s" />
 <rect class="lang-sq" x="62" y="252" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.46s" />
 <rect class="lang-sq" x="84" y="252" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.48s" />
-<rect class="lang-sq" x="106" y="252" width="18" height="18" rx="3.5" fill="#9A1218" style="animation-delay:1.49s" />
+<rect class="lang-sq" x="106" y="252" width="18" height="18" rx="3.5" fill="#5A0D12" style="animation-delay:1.49s" />
 <rect class="lang-sq" x="128" y="252" width="18" height="18" rx="3.5" fill="#5A0D12" style="animation-delay:1.51s" />
 <rect class="lang-sq" x="150" y="252" width="18" height="18" rx="3.5" fill="#5A0D12" style="animation-delay:1.53s" />
 <rect class="lang-sq" x="172" y="252" width="18" height="18" rx="3.5" fill="#5A0D12" style="animation-delay:1.55s" />
@@ -148,7 +148,7 @@
     
       <rect x="305" y="123" width="14" height="14" rx="3" fill="#E1141A" />
       <text class="mono txt" x="330" y="136" font-size="15" font-weight="700">TypeScript</text>
-      <text class="mono sec" x="590" y="136" font-size="14" text-anchor="end">19%</text>
+      <text class="mono sec" x="590" y="136" font-size="14" text-anchor="end">18%</text>
     
       <rect x="305" y="163" width="14" height="14" rx="3" fill="#9A1218" />
       <text class="mono txt" x="330" y="176" font-size="15" font-weight="700">JavaScript</text>
@@ -156,7 +156,7 @@
     
       <rect x="305" y="203" width="14" height="14" rx="3" fill="#5A0D12" />
       <text class="mono txt" x="330" y="216" font-size="15" font-weight="700">Rust</text>
-      <text class="mono sec" x="590" y="216" font-size="14" text-anchor="end">12%</text>
+      <text class="mono sec" x="590" y="216" font-size="14" text-anchor="end">13%</text>
     
       <rect x="305" y="243" width="14" height="14" rx="3" fill="#24100F" />
       <text class="mono txt" x="330" y="256" font-size="15" font-weight="700">Python</text>
